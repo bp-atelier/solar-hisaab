@@ -152,34 +152,88 @@ export function WikiArticleDrawer({ node, onClose }: WikiArticleDrawerProps) {
                 style={{ borderColor: 'var(--border-subtle)' }}
               >
                 {node.depth2_practical.comparisonTable && (
-                  <div className="overflow-x-auto rounded-xl border" style={{ borderColor: 'var(--border-subtle)', backgroundColor: 'var(--bg-surface)' }}>
-                    <table className="w-full min-w-[360px] border-collapse text-left text-[12px]">
-                      <thead>
-                        <tr style={{ backgroundColor: 'var(--bg-surface-muted)', color: 'var(--text-muted)' }}>
-                          {node.depth2_practical.comparisonTable.headers.map((h, i) => (
-                            <th key={i} className="px-3 py-2 font-bold">
-                              {getLocalized(h, lang)}
-                            </th>
-                          ))}
-                        </tr>
-                      </thead>
-                      <tbody>
-                        {node.depth2_practical.comparisonTable.rows.map((row, ri) => (
-                          <tr
+                  <>
+                    {/* Mobile-friendly stacked cards (no horizontal clipping on narrow screens) */}
+                    <div className="space-y-2 sm:hidden">
+                      {node.depth2_practical.comparisonTable.rows.map((row, ri) => {
+                        const headers = node.depth2_practical.comparisonTable!.headers;
+                        const label = row[0] ? getLocalized(row[0], lang) : '';
+                        const cols = row.slice(1);
+                        return (
+                          <div
                             key={ri}
-                            className="border-t"
-                            style={{ borderColor: 'var(--border-subtle)', color: 'var(--text-primary)' }}
+                            className="rounded-xl border p-3"
+                            style={{
+                              borderColor: 'var(--border-subtle)',
+                              backgroundColor: 'var(--bg-surface)',
+                            }}
                           >
-                            {row.map((cell, ci) => (
-                              <td key={ci} className="px-3 py-2 leading-snug">
-                                {getLocalized(cell, lang)}
-                              </td>
+                            <div
+                              className="text-[11px] font-bold tracking-wide uppercase"
+                              style={{ color: 'var(--text-muted)' }}
+                            >
+                              {label}
+                            </div>
+                            <div className="mt-2 grid grid-cols-1 gap-2">
+                              {cols.map((cell, ci) => (
+                                <div
+                                  key={ci}
+                                  className="rounded-lg px-2.5 py-1.5"
+                                  style={{ backgroundColor: 'var(--bg-surface-muted)' }}
+                                >
+                                  <div
+                                    className="text-[11px] font-bold"
+                                    style={{ color: 'var(--accent-teal)' }}
+                                  >
+                                    {headers[ci + 1] ? getLocalized(headers[ci + 1], lang) : ''}
+                                  </div>
+                                  <div
+                                    className="mt-0.5 text-[12px] leading-snug"
+                                    style={{ color: 'var(--text-primary)' }}
+                                  >
+                                    {getLocalized(cell, lang)}
+                                  </div>
+                                </div>
+                              ))}
+                            </div>
+                          </div>
+                        );
+                      })}
+                    </div>
+
+                    {/* Desktop/tablet table */}
+                    <div
+                      className="hidden overflow-x-auto rounded-xl border sm:block"
+                      style={{ borderColor: 'var(--border-subtle)', backgroundColor: 'var(--bg-surface)' }}
+                    >
+                      <table className="w-full border-collapse text-left text-[12px]">
+                        <thead>
+                          <tr style={{ backgroundColor: 'var(--bg-surface-muted)', color: 'var(--text-muted)' }}>
+                            {node.depth2_practical.comparisonTable.headers.map((h, i) => (
+                              <th key={i} className="px-3 py-2 font-bold">
+                                {getLocalized(h, lang)}
+                              </th>
                             ))}
                           </tr>
-                        ))}
-                      </tbody>
-                    </table>
-                  </div>
+                        </thead>
+                        <tbody>
+                          {node.depth2_practical.comparisonTable.rows.map((row, ri) => (
+                            <tr
+                              key={ri}
+                              className="border-t"
+                              style={{ borderColor: 'var(--border-subtle)', color: 'var(--text-primary)' }}
+                            >
+                              {row.map((cell, ci) => (
+                                <td key={ci} className="px-3 py-2 leading-snug">
+                                  {getLocalized(cell, lang)}
+                                </td>
+                              ))}
+                            </tr>
+                          ))}
+                        </tbody>
+                      </table>
+                    </div>
+                  </>
                 )}
 
                 <div>

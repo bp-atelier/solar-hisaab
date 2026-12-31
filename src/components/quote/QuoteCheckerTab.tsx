@@ -108,12 +108,12 @@ export function QuoteCheckerTab() {
             boxShadow: 'var(--card-shadow)',
           }}
         >
-          <div className="flex items-center justify-between gap-2">
+          <div className="flex flex-wrap items-center justify-between gap-2">
             <h3 className="text-[16px] font-bold" style={{ color: 'var(--text-primary)' }}>
               {t.quote.vendorSectionTitle}
             </h3>
             <span
-              className="rounded-full px-2.5 py-0.5 text-[11px] font-bold"
+              className="shrink-0 whitespace-nowrap rounded-full px-2.5 py-0.5 text-[11px] font-bold"
               style={{
                 backgroundColor: 'var(--pill-teal-bg)',
                 color: 'var(--pill-teal-text)',

@@ -145,7 +145,7 @@ export function CalculatorTab() {
           <div className="min-w-0 flex-1">
             <div className="flex flex-wrap items-center gap-1.5">
               <h4
-                className="truncate text-[15px] font-bold sm:text-[16px]"
+                className="text-[15px] leading-snug font-bold sm:text-[16px]"
                 style={{ color: 'var(--text-primary)' }}
               >
                 {opts.name}
@@ -156,7 +156,7 @@ export function CalculatorTab() {
                 </PillBadge>
               )}
             </div>
-            <p className="mt-0.5 truncate text-[12px]" style={{ color: 'var(--text-secondary)' }}>
+            <p className="mt-0.5 text-[12px] leading-snug" style={{ color: 'var(--text-secondary)' }}>
               {opts.subtitle}
             </p>
             <div className="mt-1.5 flex flex-wrap items-center gap-1.5">
