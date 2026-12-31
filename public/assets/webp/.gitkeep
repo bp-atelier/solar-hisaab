@@ -1,0 +1,2 @@
+# Place optimized local WebP cutouts and scene photos (< 45 KB each) in this directory.
+# Components automatically render crisp SVG silhouette fallbacks when assets are absent.

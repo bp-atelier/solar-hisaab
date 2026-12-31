@@ -1,0 +1,8 @@
+Generate a bold, scroll-stopping 16:9 landscape cover thumbnail (1280x720 or 1600x900) for a modern Indian offline-first solar calculator & guide PWA called "Solar Hisaab".
+
+Art Direction & Exact Visual DNA:
+- Centerpiece motif inspired directly by the app's real icon: a bright warm amber sun (#F59E0B) with clean geometric rays rising behind a sleek deep-teal solar panel array (#0F766E with #134E4A outline and soft mint #99F6E4 grid lines), resting on a sturdy emerald-green base (#15803D).
+- Background: warm cream-sand minimal sunlit gradient (#FAF8F5 to #E8F5E9) with subtle stylized architectural contour lines suggesting an Indian rooftop terrace and gentle golden sunlight beams.
+- Visual cues woven softly around the centerpiece: minimalist flat-geometric silhouettes of a shaded home battery bank, a clean rising electricity flow arc in amber/teal, and airy sky shapes.
+- Style: crisp modern indie product illustration, tactile editorial vector-meets-soft-3D-paper aesthetic, high contrast, generous negative space, instantly legible when shrunk to a small storefront card thumbnail.
+- Strictly NO text, NO letters, NO numbers, NO badges, NO logos, NO UI screenshots, NO watermarks anywhere in the image.

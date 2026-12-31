@@ -1,0 +1,18 @@
+{
+  "name": "Solar Hisaab — सोलर हिसाब",
+  "short_name": "Solar Hisaab",
+  "description": "Offline-first bilingual solar calculator, 2D layout & airflow visualizer, vendor quote auditor, and progressive guide.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#FAF8F5",
+  "theme_color": "#FAF8F5",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

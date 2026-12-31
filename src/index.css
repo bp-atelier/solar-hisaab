@@ -1,0 +1,187 @@
+@import "tailwindcss";
+
+:root,
+[data-theme="light"] {
+  --bg-canvas: #faf8f5;
+  --bg-surface: #ffffff;
+  --bg-surface-elevated: #ffffff;
+  --bg-surface-muted: #f3efe9;
+  --bg-header: rgba(250, 248, 245, 0.88);
+  --bg-icon-well: #f2ede4;
+
+  --text-primary: #1e293b;
+  --text-secondary: #475569;
+  --text-muted: #64748b;
+
+  --border-subtle: #e6dfd3;
+  --border-strong: #d3c9b9;
+
+  --accent-emerald: #15803d;
+  --pill-emerald-bg: #e8f5e9;
+  --pill-emerald-text: #14532d;
+
+  --accent-amber: #d97706;
+  --pill-amber-bg: #fef3c7;
+  --pill-amber-text: #78350f;
+
+  --accent-teal: #0f766e;
+  --pill-teal-bg: #ccfbf1;
+  --pill-teal-text: #134e4a;
+
+  --accent-indigo: #4338ca;
+  --pill-indigo-bg: #e0e7ff;
+  --pill-indigo-text: #312e81;
+
+  --accent-rose: #dc2626;
+  --pill-rose-bg: #fee2e2;
+  --pill-rose-text: #7f1d1d;
+
+  --pill-neutral-bg: #efebe4;
+  --pill-neutral-text: #334155;
+
+  --card-shadow: 0 2px 10px -2px rgba(30, 41, 59, 0.06), 0 1px 3px rgba(30, 41, 59, 0.04);
+  --card-shadow-hover: 0 8px 22px -6px rgba(30, 41, 59, 0.11), 0 2px 6px rgba(30, 41, 59, 0.05);
+
+  --wire-dc: #f59e0b;
+  --wire-ac: #14b8a6;
+  --wire-grid-import: #6366f1;
+  --wire-grid-export: #10b981;
+  --heat-danger: #ef4444;
+
+  color-scheme: light;
+}
+
+[data-theme="dark"] {
+  --bg-canvas: #111318;
+  --bg-surface: #1a1d24;
+  --bg-surface-elevated: #20242d;
+  --bg-surface-muted: #242934;
+  --bg-header: rgba(17, 19, 24, 0.88);
+  --bg-icon-well: #252a35;
+
+  --text-primary: #e5e7eb;
+  --text-secondary: #b4bac6;
+  --text-muted: #8b93a4;
+
+  --border-subtle: #2b313e;
+  --border-strong: #3b4252;
+
+  --accent-emerald: #34d399;
+  --pill-emerald-bg: rgba(52, 211, 153, 0.14);
+  --pill-emerald-text: #6ee7b7;
+
+  --accent-amber: #fbbf24;
+  --pill-amber-bg: rgba(251, 191, 36, 0.14);
+  --pill-amber-text: #fcd34d;
+
+  --accent-teal: #2dd4bf;
+  --pill-teal-bg: rgba(45, 212, 191, 0.14);
+  --pill-teal-text: #5eead4;
+
+  --accent-indigo: #818cf8;
+  --pill-indigo-bg: rgba(129, 140, 248, 0.15);
+  --pill-indigo-text: #a5b4fc;
+
+  --accent-rose: #f87171;
+  --pill-rose-bg: rgba(248, 113, 113, 0.15);
+  --pill-rose-text: #fca5a5;
+
+  --pill-neutral-bg: #262b36;
+  --pill-neutral-text: #cbd5e1;
+
+  --card-shadow: 0 2px 12px rgba(0, 0, 0, 0.3);
+  --card-shadow-hover: 0 8px 26px rgba(0, 0, 0, 0.42);
+
+  --wire-dc: #fbbf24;
+  --wire-ac: #2dd4bf;
+  --wire-grid-import: #818cf8;
+  --wire-grid-export: #34d399;
+  --heat-danger: #f87171;
+
+  color-scheme: dark;
+}
+
+@layer base {
+  html,
+  body {
+    margin: 0;
+    padding: 0;
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    font-family:
+      system-ui,
+      -apple-system,
+      "Segoe UI",
+      Roboto,
+      "Noto Sans",
+      "Noto Sans Devanagari",
+      "Nirmala UI",
+      sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    transition: background-color 180ms ease, color 180ms ease;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  button,
+  a {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--accent-teal);
+    outline-offset: 2px;
+  }
+}
+
+/* Smooth horizontal mask for right-aligned PhotoCard scene images */
+.photo-card-fade {
+  -webkit-mask-image: linear-gradient(to left, #000 55%, transparent 100%);
+  mask-image: linear-gradient(to left, #000 55%, transparent 100%);
+}
+
+/* Clean SVG energy flow animation for Tab 2 (Layout & Flow) */
+@keyframes dashFlow {
+  from {
+    stroke-dashoffset: 36;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.flow-dash {
+  stroke-dasharray: 10 8;
+  animation: dashFlow var(--flow-duration, 1.4s) linear infinite;
+}
+
+.flow-dash-reverse {
+  animation-direction: reverse;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .flow-dash {
+    animation: none;
+  }
+  html,
+  body {
+    transition: none;
+  }
+}
+
+/* Scrollbar polish for horizontal preset strips */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Safe area padding for mobile bottom navigation */
+.pb-safe {
+  padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+}

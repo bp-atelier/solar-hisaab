@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#FAF8F5" id="meta-theme-color" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="Solar Hisaab" />
+    <link rel="apple-touch-icon" href="/favicon.svg" />
+    <meta
+      name="description"
+      content="Solar Hisaab (सोलर हिसाब) — Offline-first bilingual solar calculator, 2D house & airflow diagram, quote auditor, and guide for India."
+    />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <title>Solar Hisaab — सोलर हिसाब</title>
+    <script>
+      try {
+        var raw = localStorage.getItem('solar_hisaab_state_v1');
+        if (raw) {
+          var parsed = JSON.parse(raw);
+          if (parsed && (parsed.theme === 'dark' || parsed.theme === 'light')) {
+            document.documentElement.setAttribute('data-theme', parsed.theme);
+            var meta = document.getElementById('meta-theme-color');
+            if (meta) meta.setAttribute('content', parsed.theme === 'dark' ? '#111318' : '#FAF8F5');
+          }
+          if (parsed && (parsed.language === 'hi' || parsed.language === 'en')) {
+            document.documentElement.lang = parsed.language;
+          }
+        }
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

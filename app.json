@@ -1,0 +1,43 @@
+{
+  "slug": "solar-hisaab",
+  "name": {
+    "en": "Solar Hisaab",
+    "hi": "सोलर हिसाब"
+  },
+  "version": "v1.1.0",
+  "badge": {
+    "en": "Updated",
+    "hi": "अपडेटेड"
+  },
+  "tags": [
+    "Offline-First",
+    "Utility",
+    "Solar",
+    "Calculator",
+    "India",
+    "Bilingual"
+  ],
+  "shortDesc": {
+    "en": "Offline bilingual solar sizing calculator, bill vs. solar visualizer, 2D house diagram, anti-scam quote auditor & 12-chapter wiki.",
+    "hi": "ऑफ़लाइन सोलर कैलकुलेटर, बिल बनाम सोलर तुलना, 2D घर नक्शा, एंटी-स्कैम कोटेशन जांच और 12-चैप्टर हिंदी/इंग्लिश विकी।"
+  },
+  "releaseNotes": [
+    {
+      "version": "v1.1.0",
+      "date": "2026-12-31",
+      "notes": {
+        "en": "Expanded 12-chapter bilingual Wiki (LiFePO4 vs. Lead-Acid, Peak Sun Hours, PM Surya Ghar & PM-KUSUM 2026), electricity bill vs. solar visualizer, custom Peak Sun Hours & loss %, redesigned appliance cards with per-item units, custom appliances, default subsidy note, and PWA install guide.",
+        "hi": "12-चैप्टर हिंदी/इंग्लिश विकी (LiFePO4 बनाम लेड-एसिड, पीक सन आवर्स, PM सूर्य घर और PM-KUSUM 2026), बिजली बिल बनाम सोलर तुलना, कस्टम धूप/लॉस %, नए उपकरण कार्ड, कस्टम उपकरण और PWA इंस्टॉल गाइड जोड़ा गया।"
+      }
+    }
+  ],
+  "reviews": [
+    {
+      "text": {
+        "en": "Finally a solar calculator that speaks plain English and Hindi, checks my actual bill, and flags inflated dealer quotes without asking for my phone number.",
+        "hi": "आखिरकार एक सोलर कैलकुलेटर जो बिना फ़ोन नंबर मांगे आसान भाषा में सही हिसाब बताता है और डीलर के महँगे कोटेशन को तुरंत पकड़ लेता है।"
+      },
+      "author": "BP Atelier"
+    }
+  ]
+}

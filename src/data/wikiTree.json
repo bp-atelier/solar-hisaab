@@ -1,0 +1,1023 @@
+[
+  {
+    "id": "solar-plates",
+    "category": "panels",
+    "thumbWebp": "/assets/webp/wiki-panels-thumb.webp",
+    "backdropWebp": "/assets/webp/wiki-panels-bg.webp",
+    "pillBadge": { "en": "Panels", "hi": "पैनल" },
+    "title": { "en": "Solar Plates (Panels)", "hi": "सोलर प्लेट (पैनल)" },
+    "subtitle": {
+      "en": "Poly vs. Mono PERC vs. Bifacial & TOPCon — plus shade impact",
+      "hi": "पॉली बनाम मोनो PERC बनाम बाईफेशियल और TOPCon — और छाया का असर"
+    },
+    "searchTags": ["plate", "panel", "solar", "dhoop", "mono", "poly", "perc", "bifacial", "topcon", "half-cut", "chhat", "shade", "chhaya", "watt", "efficiency"],
+    "depth1_eli5": {
+      "analogy": {
+        "en": "A solar plate is like a sun-catcher tray. The cleaner and stronger the sunlight hitting it, the more electricity flows into your home — just like a bucket fills faster under a wide-open tap.",
+        "hi": "सोलर प्लेट धूप पकड़ने की थाली जैसी होती है। जितनी साफ और पूरी धूप इस पर पड़ेगी, उतनी ज़्यादा बिजली बनेगी — बिल्कुल खुले नल के नीचे तेज़ी से भरती बाल्टी की तरह।"
+      },
+      "visualRuleOfThumb": {
+        "en": "Even a small shadow from a tree branch, dish antenna, or water tank on one corner can drag down the output of the entire plate string.",
+        "hi": "पेड़ की डाली, डिश एंटीना या पानी की टंकी की छोटी सी छाया भी पूरी लाइन की बिजली उत्पादन क्षमता काफी कम कर सकती है।"
+      }
+    },
+    "depth2_practical": {
+      "comparisonTable": {
+        "headers": [
+          { "en": "Type", "hi": "प्रकार" },
+          { "en": "Efficiency", "hi": "क्षमता" },
+          { "en": "Best For", "hi": "किसके लिए सही" }
+        ],
+        "rows": [
+          [
+            { "en": "Poly (Blue)", "hi": "पॉली (नीला)" },
+            { "en": "~16–17%", "hi": "~16–17%" },
+            { "en": "Older budget setups, lots of roof space", "hi": "पुराना बजट सेटअप, ज़्यादा खाली छत" }
+          ],
+          [
+            { "en": "Mono PERC (Dark)", "hi": "मोनो PERC (काला)" },
+            { "en": "~20–21%", "hi": "~20–21%" },
+            { "en": "Most Indian homes & shops (best value)", "hi": "ज़्यादातर भारतीय घर और दुकान (सबसे बढ़िया)" }
+          ],
+          [
+            { "en": "Bifacial / N-Type TOPCon", "hi": "बाईफेशियल / N-Type TOPCon" },
+            { "en": "~21.5–23.5%", "hi": "~21.5–23.5%" },
+            { "en": "Tight roofs, hot climates & elevated stands", "hi": "कम छत, तेज़ गर्मी और ऊंचे स्टैंड पर" }
+          ]
+        ]
+      },
+      "buyingAdvice": [
+        {
+          "en": "Ask for half-cut Mono PERC (540W–550W) or N-Type TOPCon (575W–600W+) with BIS certification printed on the back sticker.",
+          "hi": "पीछे के स्टीकर पर BIS प्रमाणन वाली हाफ-कट मोनो PERC (540W–550W) या N-Type TOPCon (575W–600W+) प्लेट मांगें।"
+        },
+        {
+          "en": "N-Type TOPCon loses less power in peak Indian summer heat (lower temperature coefficient) than older Poly or P-Type panels.",
+          "hi": "तेज़ भारतीय गर्मी में N-Type TOPCon पैनल पुराने पॉली या P-Type पैनल के मुकाबले कम बिजली खोते हैं।"
+        }
+      ]
+    },
+    "depth3_deepDive": {
+      "technicalExplanation": {
+        "en": "Most residential arrays wire panels in series to raise DC voltage. When one cell is shaded, it behaves like a resistor and chokes current through the whole string unless bypass diodes isolate that sub-string. Half-cut cells split the panel into two parallel halves so shading the bottom half still leaves the top half generating. Bifacial panels absorb reflected light (albedo) from the rear glass — useful only when mounted elevated over a bright surface.",
+        "hi": "ज्यादातर सिस्टम में वोल्टेज बढ़ाने के लिए पैनल सीरीज़ में जोड़े जाते हैं। एक सेल पर छाया पड़ने से वह पूरी लाइन का करंट रोक सकता है, जब तक बायपास डायोड उसे अलग न कर दे। हाफ-कट सेल पैनल को दो हिस्सों में बांटते हैं ताकि आधी छाया होने पर बाकी आधा काम करता रहे। बाईफेशियल पैनल केवल ऊंचे स्टैंड और सफेद/हल्की छत पर पीछे से अतिरिक्त बिजली बनाते हैं।"
+      },
+      "vendorTraps": [
+        {
+          "en": "Selling leftover 335W Poly plates at Mono PERC prices without writing the wattage on the invoice.",
+          "hi": "बिल पर वॉट लिखे बिना पुरानी 335W पॉली प्लेट को मोनो PERC के रेट पर बेचना।"
+        },
+        {
+          "en": "Quoting bifacial glass-to-glass plates while installing them low against a dark floor where the back gets zero reflected light.",
+          "hi": "बाईफेशियल प्लेट को गहरे फर्श के बिल्कुल पास नीचे लगाना जहां पीछे की तरफ से कोई रोशनी न मिले।"
+        }
+      ],
+      "relatedDiagramPreset": {
+        "hasRoofShade": true,
+        "panelPlacement": "roof_elevated",
+        "timeOfDay": "sunny_day"
+      }
+    }
+  },
+  {
+    "id": "battery-types",
+    "category": "batteries",
+    "thumbWebp": "/assets/webp/wiki-batteries-thumb.webp",
+    "backdropWebp": "/assets/webp/wiki-batteries-bg.webp",
+    "pillBadge": { "en": "Must Read", "hi": "ज़रूर पढ़ें" },
+    "title": {
+      "en": "Battery Types: Tubular vs. Lithium LiFePO4",
+      "hi": "बैटरी के प्रकार: ट्यूबलर बनाम लिथियम LiFePO4"
+    },
+    "subtitle": {
+      "en": "Why different batteries exist, what LiFePO4 is, and real cost over 10 years",
+      "hi": "अलग-अलग बैटरी क्यों होती हैं, LiFePO4 क्या है और 10 साल का असली खर्च"
+    },
+    "searchTags": ["battery", "tubular", "lead acid", "lithium", "lifepo4", "lfp", "c10", "c20", "dod", "bms", "water", "distilled", "maintenance", "backup", "raat", "heat", "garmi", "shade", "life"],
+    "depth1_eli5": {
+      "analogy": {
+        "en": "Think of a battery like a water tank for electricity. Tubular Lead-Acid is like a big heavy cement tank: cheaper to buy, but you shouldn't empty it past half and you have to top up water regularly. Lithium LiFePO4 is like a sleek pressurized steel tank: costs more upfront, weighs a third as much, needs zero water, can be emptied nearly all the way, and lasts 2–3× longer.",
+        "hi": "बैटरी बिजली की पानी टंकी जैसी है। ट्यूबलर लेड-एसिड भारी सीमेंट टंकी जैसी है: खरीदने में सस्ती, पर आधी से ज़्यादा खाली न करें और बार-बार पानी भरें। लिथियम LiFePO4 आधुनिक बंद टंकी जैसी है: शुरू में महँगी, वजन में हल्की, पानी की ज़रूरत नहीं, लगभग पूरी खाली की जा सकती है और 2–3 गुना ज़्यादा चलती है।"
+      },
+      "visualRuleOfThumb": {
+        "en": "On a tight budget or mild power cuts? C10 Tubular Lead-Acid works well. Want zero maintenance, fast charging, small space, or long 8–10 yr life? Pick Lithium LiFePO4.",
+        "hi": "कम बजट हो तो C10 ट्यूबलर लेड-एसिड सही है। बिना रखरखाव, तेज़ चार्जिंग, कम जगह और 8–10 साल की लंबी उम्र चाहिए तो लिथियम LiFePO4 चुनें।"
+      }
+    },
+    "depth2_practical": {
+      "comparisonTable": {
+        "headers": [
+          { "en": "Feature", "hi": "खासियत" },
+          { "en": "Tubular Lead-Acid (12V 150Ah)", "hi": "ट्यूबलर लेड-एसिड (12V 150Ah)" },
+          { "en": "Lithium LiFePO4 (12.8V 100Ah)", "hi": "लिथियम LiFePO4 (12.8V 100Ah)" }
+        ],
+        "rows": [
+          [
+            { "en": "What is inside?", "hi": "अंदर क्या है?" },
+            { "en": "Lead plates + liquid sulfuric acid", "hi": "लेड प्लेट + तेज़ाब और पानी" },
+            { "en": "Lithium Iron Phosphate cells + smart BMS chip", "hi": "लिथियम आयरन फॉस्फेट सेल + स्मार्ट BMS चिप" }
+          ],
+          [
+            { "en": "Upfront Price", "hi": "शुरुआती कीमत" },
+            { "en": "~₹14,000 – ₹17,000", "hi": "~₹14,000 – ₹17,000" },
+            { "en": "~₹25,000 – ₹32,000", "hi": "~₹25,000 – ₹32,000" }
+          ],
+          [
+            { "en": "Usable Capacity (DoD)", "hi": "असली उपयोगी बैकअप" },
+            { "en": "50–60% (~918 Wh usable)", "hi": "50–60% (~918 Wh उपयोगी)" },
+            { "en": "85–90% (~979 Wh usable)", "hi": "85–90% (~979 Wh उपयोगी)" }
+          ],
+          [
+            { "en": "Round-trip Efficiency", "hi": "चार्जिंग दक्षता" },
+            { "en": "~80–85% (more heat loss)", "hi": "~80–85% (गर्मी में ज़्यादा नुकसान)" },
+            { "en": "~92–96% (very fast charge)", "hi": "~92–96% (तेज़ चार्जिंग)" }
+          ],
+          [
+            { "en": "Typical Lifespan", "hi": "औसत उम्र" },
+            { "en": "3 – 5 years (~1,000–1,200 cycles)", "hi": "3 – 5 साल (~1,000–1,200 साइकिल)" },
+            { "en": "8 – 12 years (~3,500–6,000 cycles)", "hi": "8 – 12 साल (~3,500–6,000 साइकिल)" }
+          ],
+          [
+            { "en": "Maintenance & Gas", "hi": "देखभाल और गैस" },
+            { "en": "Distilled water every 2–3 months + vents hydrogen gas", "hi": "हर 2–3 महीने में डिस्टिल्ड पानी + गैस निकलती है" },
+            { "en": "Zero maintenance, sealed, safe indoors", "hi": "जीरो मेंटेनेंस, पूरी तरह सीलबंद, कमरे में सुरक्षित" }
+          ],
+          [
+            { "en": "Weight (approx.)", "hi": "वजन (लगभग)" },
+            { "en": "~55 – 60 kg (very heavy)", "hi": "~55 – 60 किलो (काफी भारी)" },
+            { "en": "~12 – 15 kg (lightweight)", "hi": "~12 – 15 किलो (हल्का)" }
+          ]
+        ]
+      },
+      "buyingAdvice": [
+        {
+          "en": "Over 10 years, you may replace a Lead-Acid battery twice (costing ₹30k–₹34k + water), making LiFePO4 often cheaper per year of life.",
+          "hi": "10 साल में लेड-एसिड बैटरी दो बार बदलनी पड़ सकती है (~₹30k–₹34k + पानी), इसलिए लंबी अवधि में LiFePO4 अक्सर सस्ती पड़ती है।"
+        },
+        {
+          "en": "For Lead-Acid solar use, ALWAYS buy C10-rated solar batteries — not normal C20 home inverter batteries.",
+          "hi": "लेड-एसिड में हमेशा C10 रेटिंग वाली सोलर बैटरी लें — सामान्य C20 इन्वर्टर बैटरी सोलर की तेज़ चार्जिंग नहीं झेल पाती।"
+        },
+        {
+          "en": "Why LiFePO4 (and NOT phone Lithium-ion/NMC)? LiFePO4 is thermally super stable — it does not catch fire easily in hot Indian summers like NMC/LCO laptop batteries.",
+          "hi": "फोन वाली लिथियम (NMC) के मुकाबले LiFePO4 बहुत सुरक्षित है — यह भारतीय गर्मी में आसानी से आग नहीं पकड़ती और बहुत ज़्यादा चार्ज साइकिल देती है।"
+        }
+      ]
+    },
+    "depth3_deepDive": {
+      "technicalExplanation": {
+        "en": "Why does a 100Ah Lithium battery match a 150Ah Lead-Acid battery in real backup? Because Lead-Acid suffers rapid sulfation if discharged deeply (safe DoD ~50–60%) and loses ~15% energy during charging. LiFePO4 (Lithium Iron Phosphate) maintains a flat 12.8V curve, allows 85–90% Depth of Discharge (DoD), and includes an internal BMS (Battery Management System) that protects against overcharge, over-discharge, short-circuit, and cell imbalance. Meanwhile, temperature aging hits Lead-Acid hardest: roughly every +10°C above 25°C can cut its life nearly in half.",
+        "hi": "100Ah की लिथियम बैटरी असली बैकअप में 150Ah की लेड-एसिड के बराबर क्यों होती है? क्योंकि लेड-एसिड को 50–60% से ज़्यादा खाली करने पर उसकी प्लेट खराब होने लगती हैं। LiFePO4 में 85–90% तक बिजली निकाली जा सकती है और इसके अंदर BMS (बैटरी मैनेजमेंट सिस्टम) चिप होती है जो ओवर-चार्ज, ओवर-डिस्चार्ज और शॉर्ट-सर्किट से बचाती है। 25°C से हर +10°C ऊपर गर्मी लेड-एसिड की उम्र लगभग आधी कर देती है।"
+      },
+      "vendorTraps": [
+        {
+          "en": "Installing a lithium battery without confirming the inverter supports LiFePO4 charging voltage profiles (or BMS communication).",
+          "hi": "यह जांचे बिना लिथियम बैटरी लगा देना कि इन्वर्टर LiFePO4 चार्जिंग वोल्टेज को सपोर्ट करता है या नहीं।"
+        },
+        {
+          "en": "Selling regular C20 home inverter batteries as 'Solar Batteries' (C10 handles higher solar charge currents better).",
+          "hi": "सामान्य C20 घरेलू बैटरी को 'सोलर बैटरी' कहकर बेच देना।"
+        },
+        {
+          "en": "Mixing an old battery with a new battery in the same 24V/48V series bank — the weak battery ruins the new one fast.",
+          "hi": "एक ही 24V/48V बैंक में पुरानी और नई बैटरी मिलाकर लगाना, जिससे नई बैटरी भी जल्दी खराब हो जाती है।"
+        }
+      ],
+      "relatedDiagramPreset": {
+        "topology": "off-grid",
+        "batteryLocation": "sealed_sun_box",
+        "timeOfDay": "sunny_day"
+      }
+    }
+  },
+  {
+    "id": "peak-sun-hours",
+    "category": "basics",
+    "thumbWebp": "/assets/webp/wiki-panels-thumb.webp",
+    "backdropWebp": "/assets/webp/wiki-panels-bg.webp",
+    "pillBadge": { "en": "Core Concept", "hi": "ज़रूरी कॉन्सेप्ट" },
+    "title": {
+      "en": "Peak Sun Hours & Solar Losses",
+      "hi": "पीक सन आवर्स और बिजली नुकसान (Loss %)"
+    },
+    "subtitle": {
+      "en": "Why 10 hours of daylight ≠ 10 hours of full solar output",
+      "hi": "10 घंटे दिन की रोशनी का मतलब 10 घंटे पूरी सोलर बिजली क्यों नहीं होता"
+    },
+    "searchTags": ["peak sun hours", "psh", "sun", "dhoop", "loss", "efficiency", "derating", "dust", "dhool", "temperature", "heat", "generation", "units", "calculator", "custom"],
+    "depth1_eli5": {
+      "analogy": {
+        "en": "Even if the sun is in the sky from 6 AM to 6 PM (12 hours), early morning and late evening sun is weak and slanted. 'Peak Sun Hours' squishes all that day's sunlight into how many hours of STRONG noon-strength sunshine (1,000 W/m²) it equals.",
+        "hi": "भले ही सूरज सुबह 6 से शाम 6 (12 घंटे) आकाश में रहता है, लेकिन सुबह और शाम की धूप हल्की होती है। 'पीक सन आवर्स' पूरे दिन की धूप को दोपहर की पूरी तेज़ धूप (1,000 W/m²) के बराबर घंटों में नापता है।"
+      },
+      "visualRuleOfThumb": {
+        "en": "In India: Rajasthan/Gujarat get ~5.0–5.5 peak sun hrs, Central/UP/South get ~4.2–4.8 hrs, and hilly/cloudy areas get ~3.5–4.0 hrs. Expect ~18–25% real-world system loss before the power reaches your sockets.",
+        "hi": "भारत में राजस्थान/गुजरात में ~5.0–5.5, मध्य/UP/दक्षिण में ~4.2–4.8 और पहाड़ी/बादल वाले इलाकों में ~3.5–4.0 पीक सन आवर्स मिलते हैं। घर के सॉकेट तक आते-आते ~18–25% स्वाभाविक नुकसान मानकर चलें।"
+      }
+    },
+    "depth2_practical": {
+      "comparisonTable": {
+        "headers": [
+          { "en": "Where Does Power Go? (Loss)", "hi": "बिजली कहां कम होती है?" },
+          { "en": "Typical Loss %", "hi": "अनुमानित नुकसान %" },
+          { "en": "How to Reduce It", "hi": "कैसे कम करें" }
+        ],
+        "rows": [
+          [
+            { "en": "High panel heat in summer", "hi": "गर्मी से पैनल गर्म होना" },
+            { "en": "5% – 10%", "hi": "5% – 10%" },
+            { "en": "Leave airflow gap under panels", "hi": "पैनल के नीचे हवा के लिए जगह रखें" }
+          ],
+          [
+            { "en": "Dust & bird droppings", "hi": "धूल और पक्षियों की बीट" },
+            { "en": "4% – 8%", "hi": "4% – 8%" },
+            { "en": "Rinse softly with water every 2 weeks", "hi": "हर 2 हफ्ते में सादे पानी से धोएं" }
+          ],
+          [
+            { "en": "Inverter & MPPT conversion", "hi": "इन्वर्टर रूपांतरण (DC→AC)" },
+            { "en": "4% – 6%", "hi": "4% – 6%" },
+            { "en": "Buy quality MPPT inverter", "hi": "अच्छा MPPT इन्वर्टर चुनें" }
+          ],
+          [
+            { "en": "Cable resistance & mismatch", "hi": "तार का नुकसान" },
+            { "en": "2% – 4%", "hi": "2% – 4%" },
+            { "en": "Use short 4–6 sq mm copper DC cable", "hi": "छोटा 4–6 sq mm कॉपर DC तार रखें" }
+          ],
+          [
+            { "en": "Battery round-trip loss (Off-Grid)", "hi": "बैटरी चार्ज/डिस्चार्ज (ऑफ-ग्रिड)" },
+            { "en": "+7% – 15%", "hi": "+7% – 15%" },
+            { "en": "LiFePO4 loses less than Lead-Acid", "hi": "LiFePO4 में कम नुकसान होता है" }
+          ]
+        ]
+      },
+      "buyingAdvice": [
+        {
+          "en": "Rule of thumb: A 1 kW on-grid rooftop system in most Indian cities makes roughly 110–130 units/month averaged across the whole year (more in summer, less in monsoon).",
+          "hi": "सीधा नियम: भारत के अधिकतर शहरों में 1 kW ऑन-ग्रिड सिस्टम पूरे साल के औसत से हर महीने लगभग 110–130 यूनिट बिजली बनाता है।"
+        },
+        {
+          "en": "If a vendor promises '1 kW makes 180 units/month every single month', they are ignoring real-world losses and monsoon.",
+          "hi": "अगर कोई डीलर '1 kW से हर महीने 180 यूनिट' का वादा करे, तो वह गर्मी, धूल और मानसून के नुकसान को छुपा रहा है।"
+        }
+      ]
+    },
+    "depth3_deepDive": {
+      "technicalExplanation": {
+        "en": "The formula used in Solar Hisaab is: Monthly Generation (Units) = System kW × Peak Sun Hours × (1 - Loss%/100) × 30. In technical quotes, (1 - Loss%/100) is called Performance Ratio (PR). A well-built On-Grid plant has PR ≈ 0.78–0.84 (16–22% loss). An Off-Grid battery system has PR ≈ 0.70–0.76 (24–30% loss) because energy must also pass through battery charging chemistry.",
+        "hi": "सोलर हिसाब का सूत्र है: मासिक उत्पादन (यूनिट) = सिस्टम kW × पीक सन आवर्स × (1 - लॉस%/100) × 30। तकनीकी भाषा में इसे परफॉर्मेंस रेशियो (PR) कहते हैं। अच्छे ऑन-ग्रिड सिस्टम का PR ~0.78–0.84 होता है और बैटरी वाले ऑफ-ग्रिड सिस्टम का PR ~0.70–0.76।"
+      },
+      "vendorTraps": [
+        {
+          "en": "Calculating output using lab STC wattage (25°C cell temp) instead of real Indian rooftop temperatures (55–65°C cell temp).",
+          "hi": "असली छत के तापमान (55–65°C) की जगह लैब के 25°C वाले आदर्श आंकड़ों से उत्पादन दिखाना।"
+        }
+      ]
+    }
+  },
+  {
+    "id": "electrical-units-jargon",
+    "category": "basics",
+    "thumbWebp": "/assets/webp/wiki-inverters-thumb.webp",
+    "backdropWebp": "/assets/webp/wiki-inverters-bg.webp",
+    "pillBadge": { "en": "Jargon Buster", "hi": "शब्दावली" },
+    "title": {
+      "en": "Units & Vendor Jargon Explained",
+      "hi": "W, kW, kVA, kWh (यूनिट), Ah और अन्य शब्द"
+    },
+    "subtitle": {
+      "en": "Decode every confusing technical word a vendor throws at you",
+      "hi": "वेंडर की हर तकनीकी भाषा को आसान हिंदी/अंग्रेज़ी में समझें"
+    },
+    "searchTags": ["watt", "kw", "kwp", "kva", "kwh", "unit", "ah", "amp", "volt", "power factor", "pf", "surge", "cuf", "pr", "jargon", "glossary", "dictionary", "meaning"],
+    "depth1_eli5": {
+      "analogy": {
+        "en": "Water analogy makes every word click instantly: Volts = water pressure, Amps = water speed, Watts = how much work the water does right now, and Units (kWh) = total liters collected in the bucket over time.",
+        "hi": "पानी के उदाहरण से सब आसान है: वोल्ट = पानी का प्रेशर, एम्पियर = पानी की धार, वॉट = इस पल कितनी ताकत लग रही है, और यूनिट (kWh) = समय के साथ बाल्टी में कितना कुल पानी जमा हुआ।"
+      },
+      "visualRuleOfThumb": {
+        "en": "1,000 Watts running for 1 hour = 1 Unit (1 kWh). Example: A 75W ceiling fan running for 10 hours uses 750 Wh = 0.75 Units.",
+        "hi": "1,000 वॉट का लोड 1 घंटे चलने पर = 1 यूनिट (1 kWh)। जैसे 75W का पंखा 10 घंटे चले तो 750 Wh = 0.75 यूनिट।"
+      }
+    },
+    "depth2_practical": {
+      "comparisonTable": {
+        "headers": [
+          { "en": "Term", "hi": "शब्द" },
+          { "en": "Plain Meaning", "hi": "आसान मतलब" }
+        ],
+        "rows": [
+          [
+            { "en": "W (Watt) & kW", "hi": "W (वॉट) और kW" },
+            { "en": "Speed of power use or panel size. 1 kW = 1,000 W.", "hi": "बिजली की ताकत। 1 kW = 1,000 W।" }
+          ],
+          [
+            { "en": "kWp (Kilowatt-peak)", "hi": "kWp" },
+            { "en": "Maximum DC power panels make in perfect lab noon sun.", "hi": "आदर्श धूप में पैनल की अधिकतम DC क्षमता।" }
+          ],
+          [
+            { "en": "kWh (1 Unit)", "hi": "kWh (1 यूनिट)" },
+            { "en": "What your electricity meter & bill actually charge you for.", "hi": "जिसके हिसाब से बिजली मीटर का बिल आता है।" }
+          ],
+          [
+            { "en": "kVA vs kW (Inverter)", "hi": "kVA बनाम kW" },
+            { "en": "Inverters are sold in VA/kVA. With 0.8 power factor, 1 kVA ≈ 800 W usable.", "hi": "इन्वर्टर kVA में बिकता है। 0.8 पावर फैक्टर पर 1 kVA ≈ 800 W असली लोड।" }
+          ],
+          [
+            { "en": "Ah (Amp-Hour)", "hi": "Ah (एम्पियर-आवर)" },
+            { "en": "Battery tank size at a given voltage (Wh = Volt × Ah).", "hi": "बैटरी टंकी का साइज़। कुल Wh = वोल्ट × Ah।" }
+          ],
+          [
+            { "en": "Surge Factor", "hi": "सर्ज लोड (शुरुआती झटका)" },
+            { "en": "Motors (pump/fridge/cooler) draw 1.5×–3× watts for 1–2 seconds at startup.", "hi": "मोटर/पंप/फ्रिज चालू होते ही 1–2 सेकंड के लिए 1.5–3 गुना बिजली खींचते हैं।" }
+          ],
+          [
+            { "en": "CUF (Capacity Utilization Factor)", "hi": "CUF" },
+            { "en": "Annual output ratio vs running 24×7 at max power (~16–20% in India).", "hi": "पूरे साल में औसत उत्पादन प्रतिशत (भारत में ~16–20%)।" }
+          ]
+        ]
+      },
+      "buyingAdvice": [
+        {
+          "en": "Always convert battery size into Watt-hours (V × Ah) before comparing prices across brands.",
+          "hi": "बैटरी की कीमत तुलना करने से पहले हमेशा उसे Wh (वोल्ट × Ah) में बदलें।"
+        },
+        {
+          "en": "A '1 kVA inverter' is NOT 1,000W usable — it typically handles ~800W continuous load.",
+          "hi": "'1 kVA इन्वर्टर' का मतलब 1,000W नहीं होता — यह लगभग ~800W लगातार लोड संभालता है।"
+        }
+      ]
+    },
+    "depth3_deepDive": {
+      "technicalExplanation": {
+        "en": "Power Factor (PF) measures the phase alignment between AC voltage and current. Resistive loads (bulbs, heaters) have PF = 1.0, while inductive motor loads (pumps, fans, compressors) have PF ≈ 0.7–0.85. That is why inverter sizing in Solar Hisaab uses VA = (Peak Load × 1.25 headroom) ÷ 0.8 PF.",
+        "hi": "पावर फैक्टर (PF) बताता है कि AC वोल्टेज और करंट कितने तालमेल में हैं। बल्ब/हीटर का PF ~1.0 होता है जबकि मोटर/फ्रिज का ~0.7–0.85। इसलिए इन्वर्टर साइज़ में (पीक लोड × 1.25) ÷ 0.8 किया जाता है।"
+      },
+      "vendorTraps": [
+        {
+          "en": "Confusing a 150Ah 12V battery (= 1,800 Wh total) with 1,800 Wh usable backup — ignoring DoD and inverter efficiency.",
+          "hi": "12V 150Ah बैटरी को पूरा 1,800 Wh उपयोगी बता देना, जबकि असली उपयोगी ऊर्जा ~918 Wh ही मिलती है।"
+        }
+      ]
+    }
+  },
+  {
+    "id": "inverters-pcu",
+    "category": "inverters",
+    "thumbWebp": "/assets/webp/wiki-inverters-thumb.webp",
+    "backdropWebp": "/assets/webp/wiki-inverters-bg.webp",
+    "pillBadge": { "en": "Inverters", "hi": "इन्वर्टर" },
+    "title": { "en": "Inverters & PCUs", "hi": "इन्वर्टर और PCU" },
+    "subtitle": {
+      "en": "On-Grid vs. Off-Grid vs. Hybrid, MPPT vs. PWM & Sine Wave",
+      "hi": "ऑन-ग्रिड बनाम ऑफ-ग्रिड बनाम हाइब्रिड, MPPT बनाम PWM और साइन वेव"
+    },
+    "searchTags": ["inverter", "pcu", "on-grid", "off-grid", "hybrid", "mppt", "pwm", "sine wave", "square wave", "bijli", "bill", "net meter", "cut", "backup"],
+    "depth1_eli5": {
+      "analogy": {
+        "en": "Solar plates speak 'DC language', while your fans, TV, and fridge speak 'AC language'. The inverter is the smart translator sitting in between.",
+        "hi": "सोलर प्लेट 'DC भाषा' बनाती हैं, जबकि आपके पंखे, टीवी और फ्रिज 'AC भाषा' समझते हैं। इन्वर्टर इन दोनों के बीच का समझदार अनुवादक (दिमाग) है।"
+      },
+      "visualRuleOfThumb": {
+        "en": "Frequent power cuts? Pick Off-Grid or Hybrid (with battery). Reliable grid power and high bills? Pick On-Grid (no battery needed).",
+        "hi": "ज़्यादा बिजली कट होती है? ऑफ-ग्रिड या हाइब्रिड (बैटरी वाला) लें। बिजली कम जाती है और बिल ज़्यादा आता है? ऑन-ग्रिड (बिना बैटरी) चुनें।"
+      }
+    },
+    "depth2_practical": {
+      "comparisonTable": {
+        "headers": [
+          { "en": "System", "hi": "सिस्टम" },
+          { "en": "Battery?", "hi": "बैटरी?" },
+          { "en": "Works in Power Cut?", "hi": "लाइट जाने पर चलेगा?" },
+          { "en": "Govt Subsidy?", "hi": "सरकारी सब्सिडी?" }
+        ],
+        "rows": [
+          [
+            { "en": "On-Grid", "hi": "ऑन-ग्रिड" },
+            { "en": "No", "hi": "नहीं" },
+            { "en": "No (anti-islanding safety)", "hi": "नहीं (सुरक्षा के लिए बंद)" },
+            { "en": "Yes (PM Surya Ghar)", "hi": "हाँ (PM सूर्य घर)" }
+          ],
+          [
+            { "en": "Off-Grid", "hi": "ऑफ-ग्रिड" },
+            { "en": "Yes", "hi": "हाँ" },
+            { "en": "Yes (independent)", "hi": "हाँ (आज़ाद चलता है)" },
+            { "en": "No", "hi": "नहीं" }
+          ],
+          [
+            { "en": "Hybrid", "hi": "हाइब्रिड" },
+            { "en": "Yes", "hi": "हाँ" },
+            { "en": "Yes + net metering", "hi": "हाँ + नेट मीटरिंग" },
+            { "en": "Selected DISCOM rules", "hi": "कुछ राज्यों/शर्तों पर" }
+          ]
+        ]
+      },
+      "buyingAdvice": [
+        {
+          "en": "Always buy a Pure Sine Wave MPPT inverter/PCU — square-wave inverters make fans hum and heat up motors.",
+          "hi": "हमेशा Pure Sine Wave MPPT इन्वर्टर/PCU लें — स्क्वेयर वेव से पंखे आवाज़ करते हैं और मोटर गर्म होती हैं।"
+        },
+        {
+          "en": "MPPT harvests 20%–30% more energy than PWM from modern 440W–600W panels.",
+          "hi": "440W–600W की आधुनिक प्लेट से MPPT, PWM के मुकाबले 20%–30% ज़्यादा बिजली निकालता है।"
+        }
+      ]
+    },
+    "depth3_deepDive": {
+      "technicalExplanation": {
+        "en": "On-Grid inverters must include Anti-Islanding protection: when grid power fails, the inverter shuts off within milliseconds so it does not back-feed live current onto the street pole where a lineman could be working. MPPT (Maximum Power Point Tracking) uses a DC-DC converter to keep the panel at Vmp while stepping voltage down and boosting charging current into the battery.",
+        "hi": "ऑन-ग्रिड इन्वर्टर में एंटी-आइलैंडिंग सुरक्षा होती है: लाइट जाते ही यह तुरंत बंद हो जाता है ताकि बिजली खंभे पर काम कर रहे लाइनमैन को करंट न लगे। MPPT तकनीक पैनल को उसके सर्वोच्च पावर पॉइंट पर रखकर अतिरिक्त वोल्टेज को करंट में बदलती है।"
+      },
+      "vendorTraps": [
+        {
+          "en": "Pitching On-Grid systems in villages with 6–8 hour daily power cuts without warning that On-Grid turns off during cuts.",
+          "hi": "रोज़ 6–8 घंटे बिजली कट वाले गांव में यह बताए बिना ऑन-ग्रिड बेचना कि लाइट जाने पर वह भी बंद हो जाता है।"
+        },
+        {
+          "en": "Quietly swapping an MPPT PCU for a cheaper PWM inverter.",
+          "hi": "ज़्यादा मुनाफे के लिए MPPT की जगह सस्ता PWM इन्वर्टर लगा देना।"
+        }
+      ],
+      "relatedDiagramPreset": {
+        "topology": "on-grid",
+        "timeOfDay": "sunny_day",
+        "hasRoofShade": false
+      }
+    }
+  },
+  {
+    "id": "pm-surya-ghar-2026",
+    "category": "subsidies",
+    "thumbWebp": "/assets/webp/wiki-panels-thumb.webp",
+    "backdropWebp": "/assets/webp/wiki-panels-bg.webp",
+    "pillBadge": { "en": "Dec 2026 Updated", "hi": "दिसंबर 2026 अपडेट" },
+    "title": {
+      "en": "PM Surya Ghar: Muft Bijli Yojana",
+      "hi": "PM सूर्य घर: मुफ्त बिजली योजना"
+    },
+    "subtitle": {
+      "en": "Up to ₹78,000 central subsidy, RWA rules, ~7% loans & state top-ups",
+      "hi": "₹78,000 तक केंद्रीय सब्सिडी, RWA नियम, ~7% लोन और राज्य टॉप-अप"
+    },
+    "searchTags": ["subsidy", "pm surya ghar", "muft bijli", "yojna", "yojana", "sarkari", "government", "scheme", "2026", "78000", "rwa", "ghs", "loan", "up", "delhi", "gujarat", "pmsuryaghar"],
+    "depth1_eli5": {
+      "analogy": {
+        "en": "The Government of India helps pay a big chunk of your rooftop solar bill directly into your bank account (DBT) once a registered vendor installs an eligible On-Grid system and your DISCOM installs a Net Meter.",
+        "hi": "भारत सरकार आपके ऑन-ग्रिड रूफटॉप सोलर लगाने पर एक बड़ा हिस्सा सीधे आपके बैंक खाते (DBT) में वापस भेजती है — जब रजिस्टर्ड वेंडर सिस्टम लगाता है और बिजली विभाग नेट मीटर फिट करता है।"
+      },
+      "visualRuleOfThumb": {
+        "en": "Central Subsidy (Individual Homes): ₹30,000 for 1 kW · ₹60,000 for 2 kW · ₹78,000 max cap for 3 kW or larger. Only apply at the official portal: pmsuryaghar.gov.in.",
+        "hi": "केंद्रीय सब्सिडी (घरेलू घर): 1 kW पर ₹30,000 · 2 kW पर ₹60,000 · 3 kW या अधिक पर अधिकतम ₹78,000। आवेदन केवल आधिकारिक पोर्टल pmsuryaghar.gov.in पर करें।"
+      }
+    },
+    "depth2_practical": {
+      "comparisonTable": {
+        "headers": [
+          { "en": "Category / State (as of Dec 2026)", "hi": "श्रेणी / राज्य (दिसंबर 2026 तक)" },
+          { "en": "Subsidy / Benefit", "hi": "सब्सिडी / लाभ" }
+        ],
+        "rows": [
+          [
+            { "en": "Residential 1 kW / 2 kW", "hi": "घरेलू 1 kW / 2 kW" },
+            { "en": "₹30,000 / ₹60,000 (Central CFA)", "hi": "₹30,000 / ₹60,000 (केंद्रीय)" }
+          ],
+          [
+            { "en": "Residential 3 kW and above", "hi": "घरेलू 3 kW या अधिक" },
+            { "en": "₹78,000 fixed maximum cap", "hi": "₹78,000 अधिकतम सीमा" }
+          ],
+          [
+            { "en": "GHS / RWA Common Facilities", "hi": "हाउसिंग सोसाइटी (GHS/RWA)" },
+            { "en": "₹18,000/kW (up to 500 kW incl. EV charging)", "hi": "₹18,000/kW (500 kW तक, EV चार्जिंग सहित)" }
+          ],
+          [
+            { "en": "Collateral-Free Bank Loan", "hi": "बिना गारंटी बैंक लोन" },
+            { "en": "Repo + 0.50% (~7% p.a.), up to 10-yr tenure", "hi": "~7% सालाना ब्याज, 10 साल तक अवधि" }
+          ],
+          [
+            { "en": "State Top-Up: Uttar Pradesh (UPNEDA)", "hi": "राज्य टॉप-अप: उत्तर प्रदेश" },
+            { "en": "+₹15,000/kW (max ₹30,000 extra on 2 kW)", "hi": "+₹15,000/kW (अधिकतम ₹30,000 अतिरिक्त)" }
+          ],
+          [
+            { "en": "State Top-Up: Delhi", "hi": "राज्य टॉप-अप: दिल्ली" },
+            { "en": "Extra state subsidy top-up up to 3 kW + GBI per unit", "hi": "3 kW तक अतिरिक्त राज्य सब्सिडी + प्रति यूनिट GBI" }
+          ],
+          [
+            { "en": "State Top-Up: Gujarat (Surya Gujarat / GUVNL)", "hi": "राज्य टॉप-अप: गुजरात" },
+            { "en": "Special state formula reducing consumer share (check portal)", "hi": "विशेष राज्य योजना से कम उपभोक्ता हिस्सा (पोर्टल जांचें)" }
+          ]
+        ]
+      },
+      "buyingAdvice": [
+        {
+          "en": "Mandatory Rule: Only ALMM + DCR (Domestic Content Requirement — Made in India cells) solar panels are eligible for PM Surya Ghar subsidy.",
+          "hi": "ज़रूरी नियम: सब्सिडी के लिए केवल ALMM और DCR (भारत में बने सोलर सेल) वाले पैनल ही मान्य हैं।"
+        },
+        {
+          "en": "Subsidy is strictly for grid-connected residential setups (On-Grid / eligible Hybrid). Pure Off-Grid setups and commercial shops do NOT get this subsidy.",
+          "hi": "यह सब्सिडी केवल घरेलू ऑन-ग्रिड सिस्टम के लिए है। पूरी तरह ऑफ-ग्रिड या कमर्शियल दुकानों पर यह नहीं मिलती।"
+        }
+      ]
+    },
+    "depth3_deepDive": {
+      "technicalExplanation": {
+        "en": "Official workflow: (1) Register on pmsuryaghar.gov.in with DISCOM consumer number, (2) Get technical feasibility approval, (3) Select an empaneled vendor & sign agreement, (4) Install DCR + ALMM panels & inverter, (5) DISCOM installs bi-directional Net Meter & uploads commissioning report, (6) Submit bank details for DBT subsidy credit. Always track application deadlines as MNRE periodically clears stagnant/inactive submissions.",
+        "hi": "प्रक्रिया: (1) pmsuryaghar.gov.in पर बिजली बिल नंबर से रजिस्ट्रेशन, (2) DISCOM से फिज़िबिलिटी अप्रूवल, (3) रजिस्टर्ड वेंडर से एग्रीमेंट, (4) DCR+ALMM पैनल लगाना, (5) नेट मीटर और कमिशनिंग रिपोर्ट, (6) बैंक खाता डालकर DBT सब्सिडी प्राप्त करना।"
+      },
+      "vendorTraps": [
+        {
+          "en": "Paying cash to a middleman promising 'instant guaranteed subsidy' or using a non-empaneled vendor.",
+          "hi": "'तुरंत पक्की सब्सिडी' बोलकर बिचौलिए को नकद देना या गैर-रजिस्टर्ड वेंडर से काम कराना।"
+        },
+        {
+          "en": "Installing cheaper non-DCR imported panels while promising subsidy — your subsidy claim will be rejected!",
+          "hi": "सस्ते इम्पोर्टेड (non-DCR) पैनल लगाकर सब्सिडी का वादा करना — क्लेम रिजेक्ट हो जाएगा!"
+        }
+      ],
+      "relatedDiagramPreset": {
+        "topology": "on-grid",
+        "panelPlacement": "roof_low",
+        "timeOfDay": "sunny_day"
+      }
+    }
+  },
+  {
+    "id": "pm-kusum-other-yojnas",
+    "category": "subsidies",
+    "thumbWebp": "/assets/webp/wiki-panels-thumb.webp",
+    "backdropWebp": "/assets/webp/wiki-panels-bg.webp",
+    "pillBadge": { "en": "Schemes 2026", "hi": "योजनाएं 2026" },
+    "title": {
+      "en": "PM-KUSUM & Other Solar Schemes (2026)",
+      "hi": "PM-KUSUM और अन्य सोलर योजनाएं (2026)"
+    },
+    "subtitle": {
+      "en": "Farm pumps, barren land income & solar financing options in India",
+      "hi": "खेती के पंप, बंजर ज़मीन से कमाई और अन्य सोलर सरकारी मदद"
+    },
+    "searchTags": ["kusum", "pm kusum", "farmer", "kisan", "khet", "pump", "borewell", "component a", "component b", "component c", "yojna", "yojana", "jansamarth", "subsidy", "2026"],
+    "depth1_eli5": {
+      "analogy": {
+        "en": "PM Surya Ghar is for house roofs. PM-KUSUM is for farmers and fields — helping replace expensive diesel pumps with solar pumps and turning sunny barren land into an income source.",
+        "hi": "PM सूर्य घर घर की छतों के लिए है, जबकि PM-KUSUM किसानों और खेतों के लिए — डीजल पंप की जगह सोलर पंप लगाने और बंजर ज़मीन से कमाई करने के लिए।"
+      },
+      "visualRuleOfThumb": {
+        "en": "For farm solar pumps under PM-KUSUM, central + state governments typically cover ~60% of the cost, leaving the farmer to pay ~40% (often even less with bank loans).",
+        "hi": "PM-KUSUM के तहत सोलर पंप पर केंद्र और राज्य सरकार मिलकर लगभग 60% सब्सिडी देती हैं (पहाड़ी/पूर्वोत्तर राज्यों में और अधिक)।"
+      }
+    },
+    "depth2_practical": {
+      "comparisonTable": {
+        "headers": [
+          { "en": "Scheme / Component", "hi": "योजना / घटक" },
+          { "en": "Who It Helps", "hi": "किसके लिए" },
+          { "en": "Support Structure", "hi": "सरकारी सहायता" }
+        ],
+        "rows": [
+          [
+            { "en": "PM-KUSUM Component A", "hi": "PM-KUSUM घटक A" },
+            { "en": "Farmers with barren/fallow land", "hi": "बंजर/खाली ज़मीन वाले किसान" },
+            { "en": "Up to 2 MW ground/stilt solar plant; sell power to DISCOM", "hi": "2 MW तक प्लांट; बिजली DISCOM को बेचें" }
+          ],
+          [
+            { "en": "PM-KUSUM Component B", "hi": "PM-KUSUM घटक B" },
+            { "en": "Off-grid farms (no grid line)", "hi": "बिना बिजली कनेक्शन वाले खेत" },
+            { "en": "30% Central + 30% State subsidy (up to 50% Central in hill/NE states)", "hi": "30% केंद्र + 30% राज्य सब्सिडी" }
+          ],
+          [
+            { "en": "PM-KUSUM Component C", "hi": "PM-KUSUM घटक C" },
+            { "en": "Existing grid-connected farm pumps", "hi": "पुराने बिजली वाले खेत के पंप" },
+            { "en": "Individual (IPS) & feeder-level (FLS) solarization", "hi": "व्यक्तिगत और फीडर-स्तरीय सोलराइजेशन" }
+          ],
+          [
+            { "en": "JanSamarth / Priority Sector Solar Loans", "hi": "JanSamarth / सोलर लोन" },
+            { "en": "Homeowners & small MSMEs", "hi": "घर मालिक और छोटे व्यापारी" },
+            { "en": "Digital bank loan portal linked to govt schemes", "hi": "सरकारी योजनाओं से जुड़े आसान बैंक लोन" }
+          ]
+        ]
+      },
+      "buyingAdvice": [
+        {
+          "en": "Always apply for PM-KUSUM only through your state's official nodal agency portal (e.g., UPKUSUM, Mahaurja, RRECL, HAREDA) — beware of fake third-party websites.",
+          "hi": "PM-KUSUM का आवेदन केवल अपने राज्य के आधिकारिक पोर्टल (जैसे UPKUSUM, Mahaurja, RRECL) पर करें — नकली वेबसाइट से बचें।"
+        }
+      ]
+    },
+    "depth3_deepDive": {
+      "technicalExplanation": {
+        "en": "As of late 2026, MNRE tracks PM-KUSUM implementation through state-level tenders and periodic timeline extensions. Farmers should verify active district quota openings with their local Krishi Vibhag or State Renewable Energy Development Agency (SNAs) before purchasing any standalone pump hardware.",
+        "hi": "दिसंबर 2026 तक MNRE राज्य टेंडरों और समय-सीमा विस्तार के ज़रिए PM-KUSUM लागू कर रहा है। कोई भी सोलर पंप खरीदने से पहले स्थानीय कृषि विभाग या राज्य नवीकरणीय ऊर्जा एजेंसी से कोटा जांच लें।"
+      },
+      "vendorTraps": [
+        {
+          "en": "Fake SMS/WhatsApp links claiming 'Pay ₹2,500 registration fee for PM-KUSUM free pump'. Never pay random UPI numbers.",
+          "hi": "'PM-KUSUM फ्री पंप के लिए ₹2,500 रजिस्ट्रेशन फीस भेजें' जैसे नकली SMS/WhatsApp से सावधान रहें।"
+        }
+      ]
+    }
+  },
+  {
+    "id": "net-metering-billing",
+    "category": "basics",
+    "thumbWebp": "/assets/webp/wiki-inverters-thumb.webp",
+    "backdropWebp": "/assets/webp/wiki-inverters-bg.webp",
+    "pillBadge": { "en": "Bills & Meters", "hi": "बिल और मीटर" },
+    "title": {
+      "en": "Net Metering & Reading Your Electricity Bill",
+      "hi": "नेट मीटरिंग और बिजली बिल कैसे समझें"
+    },
+    "subtitle": {
+      "en": "Fixed charges, per-unit slab rates, electricity duty & export credits",
+      "hi": "फिक्स्ड चार्ज, यूनिट स्लैब रेट, इलेक्ट्रिसिटी ड्यूटी और एक्सपोर्ट क्रेडिट"
+    },
+    "searchTags": ["net meter", "gross meter", "bill", "bijli", "fixed charge", "duty", "tariff", "slab", "export", "import", "discom", "zero export"],
+    "depth1_eli5": {
+      "analogy": {
+        "en": "A Net Meter is a two-way scoreboard. During sunny afternoons, extra solar power flows out to the street (+ points). At night, you pull electricity back from the grid (- points). At month end, you only pay for the difference!",
+        "hi": "नेट मीटर दो-तरफा स्कोरबोर्ड है। दोपहर में अतिरिक्त सोलर बिजली ग्रिड में जाती है (+ पॉइंट) और रात में आप ग्रिड से बिजली लेते हैं (- पॉइंट)। महीने के अंत में केवल अंतर का बिल आता है!"
+      },
+      "visualRuleOfThumb": {
+        "en": "Even with 'zero net units', your monthly bill may still include Fixed Charges (₹ per kW sanctioned load) and meter rent.",
+        "hi": "जीरो यूनिट बिल आने पर भी बिजली विभाग का फिक्स्ड चार्ज (sanctioned load के हिसाब से) और मीटर किराया लग सकता है।"
+      }
+    },
+    "depth2_practical": {
+      "comparisonTable": {
+        "headers": [
+          { "en": "Bill Line Item", "hi": "बिल में लिखा हिस्सा" },
+          { "en": "What Solar Offsets", "hi": "क्या सोलर इसे घटाता है?" }
+        ],
+        "rows": [
+          [
+            { "en": "Energy Charges (Units × Rate)", "hi": "एनर्जी चार्ज (यूनिट × रेट)" },
+            { "en": "YES — main part reduced by solar", "hi": "हाँ — सोलर इसे मुख्य रूप से घटाता है" }
+          ],
+          [
+            { "en": "Electricity Duty / FPPPA / Fuel Surcharge", "hi": "इलेक्ट्रिसिटी ड्यूटी / फ्यूल सरचार्ज" },
+            { "en": "Partially — linked to net billed units", "hi": "आंशिक रूप से — नेट यूनिट के हिसाब से घटता है" }
+          ],
+          [
+            { "en": "Fixed / Demand Charges", "hi": "फिक्स्ड / डिमांड चार्ज" },
+            { "en": "Usually NO (depends on state DISCOM)", "hi": "आमतौर पर नहीं (राज्य नियम अनुसार)" }
+          ]
+        ]
+      },
+      "buyingAdvice": [
+        {
+          "en": "Use the Electricity Bill Visualizer in the Calculator tab to enter your Units, Rate/Unit, and Additional Charges from a recent bill.",
+          "hi": "कैलकुलेटर टैब में अपने ताज़ा बिल से यूनिट, रेट और अतिरिक्त शुल्क भरकर असली बचत देखें।"
+        },
+        {
+          "en": "In most states, your solar plant size cannot exceed your sanctioned meter load (e.g., 2 kW meter load → upgrade load first for 3 kW solar).",
+          "hi": "अधिकतर राज्यों में सोलर सिस्टम आपके स्वीकृत मीटर लोड (sanctioned load) से बड़ा नहीं लग सकता।"
+        }
+      ]
+    },
+    "depth3_deepDive": {
+      "technicalExplanation": {
+        "en": "Net Metering bills you on (Import Units − Export Units). Gross Metering (rare for homes) feeds 100% of solar to the grid at a lower feed-in rate while you buy all usage at retail tariff. Zero-Export devices prevent exporting to the grid in areas where DISCOM denies net metering.",
+        "hi": "नेट मीटरिंग में (इम्पोर्ट − एक्सपोर्ट) पर बिल बनता है। ग्रॉस मीटरिंग में पूरी बिजली ग्रिड को कम रेट पर बेची जाती है। ज़ीरो-एक्सपोर्ट डिवाइस वहां लगती है जहां नेट मीटरिंग की अनुमति न हो।"
+      },
+      "vendorTraps": [
+        {
+          "en": "Promising '₹0 bill forever' without clarifying that fixed charges and annual billing settlement rules apply.",
+          "hi": "फिक्स्ड चार्ज बताए बिना 'हमेशा ₹0 बिल' का झूठा वादा करना।"
+        }
+      ]
+    }
+  },
+  {
+    "id": "wires-safety",
+    "category": "wiring",
+    "thumbWebp": "/assets/webp/wiki-wiring-thumb.webp",
+    "backdropWebp": "/assets/webp/wiki-wiring-bg.webp",
+    "pillBadge": { "en": "Must Check", "hi": "ज़रूर जांचें" },
+    "title": { "en": "Wires, Stands & Safety", "hi": "तार, स्टैंड और सुरक्षा" },
+    "subtitle": {
+      "en": "DC cable sq mm, ACDB/DCDB, SPD, earthing & lightning arrestor",
+      "hi": "DC तार (sq mm), ACDB/DCDB, SPD, अर्थिंग और लाइटनिंग अरेस्टर"
+    },
+    "searchTags": ["taar", "wire", "cable", "sq mm", "stand", "structure", "gi", "earthing", "lightning", "la", "bijli", "safety", "acdb", "dcdb", "spd", "mcb", "voltage drop"],
+    "depth1_eli5": {
+      "analogy": {
+        "en": "Wires are like water pipes. A thin, long pipe chokes water flow and wastes pressure as heat. A thick, short copper cable brings every drop of solar power down safely.",
+        "hi": "तार पानी के पाइप जैसे होते हैं। पतला और लंबा पाइप बहाव रोक देता है और गर्मी बनाता है। मोटा और छोटा कॉपर तार पूरी बिजली सुरक्षित नीचे लाता है।"
+      },
+      "visualRuleOfThumb": {
+        "en": "Always insist on 4 sq mm (or 6 sq mm for long runs) UV-resistant tinned-copper solar DC wire, separate DCDB/ACDB boxes, 2–3 earthing pits, and a lightning arrestor.",
+        "hi": "कम से कम 4 sq mm (लंबी दूरी के लिए 6 sq mm) सोलर DC कॉपर तार, अलग DCDB/ACDB, 2–3 अर्थिंग पिट और लाइटनिंग अरेस्टर ज़रूर लगवाएं।"
+      }
+    },
+    "depth2_practical": {
+      "buyingAdvice": [
+        {
+          "en": "Check the cable print: 'Solar DC Cable 4 sq mm' (EN50618 / UV double-insulated) — never regular house PVC wire outdoors.",
+          "hi": "तार पर 'Solar DC Cable 4 sq mm' छपा होना चाहिए — खुले में सामान्य घरेलू PVC तार बिल्कुल न लगाएं।"
+        },
+        {
+          "en": "Insist on Hot-Dip Galvanized (HDG/GI) structure with rust-proof SS304 nuts/bolts.",
+          "hi": "जंग से बचने के लिए हॉट-डिप गैल्वनाइज्ड (GI) स्टैंड और SS304 स्टेनलेस स्टील नट-बोल्ट मांगें।"
+        }
+      ]
+    },
+    "depth3_deepDive": {
+      "technicalExplanation": {
+        "en": "Cable power loss equals I² × R. Low-voltage 12V/24V systems carry much higher DC current for the same wattage, so runs above 15m waste noticeable power and overheat. DCDB contains DC MCB/fuse + DC SPD (Surge Protection Device); ACDB protects the AC side. Separate earthing for panels (DC), inverter (AC), and lightning arrestor prevents fire and shock.",
+        "hi": "तार में बिजली का नुकसान I² × R के हिसाब से होता है। 12V/24V सिस्टम में करंट ज़्यादा होता है, इसलिए 15 मीटर से लंबे पतले तार में बिजली गर्मी बनकर बर्बाद होती है। DCDB/ACDB और अलग अर्थिंग (DC, AC और LA) आग और करंट के झटके से बचाती है।"
+      },
+      "vendorTraps": [
+        {
+          "en": "Skipping earthing pits and lightning arrestor while charging for a generic 'safety kit'.",
+          "hi": "'सुरक्षा किट' के नाम पर पैसे लेकर अर्थिंग और लाइटनिंग अरेस्टर छोड़ देना।"
+        },
+        {
+          "en": "Using aluminum-core or undersized 2.5 sq mm DC wire on rooftops.",
+          "hi": "छत पर एल्युमिनियम या पतले 2.5 sq mm तार का इस्तेमाल करना।"
+        }
+      ],
+      "relatedDiagramPreset": {
+        "panelPlacement": "ground_yard",
+        "batteryLocation": "veranda_shaded",
+        "showLabels": true
+      }
+    }
+  },
+  {
+    "id": "almm-dcr-warranty",
+    "category": "panels",
+    "thumbWebp": "/assets/webp/wiki-panels-thumb.webp",
+    "backdropWebp": "/assets/webp/wiki-panels-bg.webp",
+    "pillBadge": { "en": "Quality Check", "hi": "क्वालिटी जांच" },
+    "title": {
+      "en": "ALMM, DCR Panels & Warranties",
+      "hi": "ALMM, DCR पैनल और वारंटी का सच"
+    },
+    "subtitle": {
+      "en": "Product vs. performance warranty & what makes a panel subsidy-eligible",
+      "hi": "प्रोडक्ट बनाम परफॉर्मेंस वारंटी और सब्सिडी योग्य पैनल की पहचान"
+    },
+    "searchTags": ["almm", "dcr", "non-dcr", "bis", "warranty", "guarantee", "degradation", "tier 1", "brand", "invoice", "serial number"],
+    "depth1_eli5": {
+      "analogy": {
+        "en": "DCR is like a 'Made in India' birth certificate for the solar cell inside the panel. ALMM is the government's approved quality phonebook.",
+        "hi": "DCR पैनल के अंदर के सेल का 'मेड इन इंडिया' सर्टिफिकेट है। ALMM सरकार द्वारा पास की गई भरोसेमंद कंपनियों की सूची है।"
+      },
+      "visualRuleOfThumb": {
+        "en": "A '25-year warranty' does NOT mean free replacement for anything that breaks for 25 years. Always check Product Warranty (10–12 yrs) separately from Performance Warranty (25–30 yrs).",
+        "hi": "'25 साल की वारंटी' का मतलब हर खराबी पर मुफ्त बदलना नहीं होता। प्रोडक्ट वारंटी (10–12 साल) और परफॉर्मेंस वारंटी (25–30 साल) अलग-अलग पढ़ें।"
+      }
+    },
+    "depth2_practical": {
+      "buyingAdvice": [
+        {
+          "en": "Take photos of every panel's barcode/serial number sticker during installation and save the PDF invoice.",
+          "hi": "लगाते समय हर पैनल के सीरियल नंबर/बारकोड की फोटो खींच लें और बिल की कॉपी संभाल कर रखें।"
+        },
+        {
+          "en": "On-Grid inverters typically have 5–10 years warranty; off-grid PCUs 2–5 years; batteries 3–5 years (Lead-Acid) or 5–10 years (LiFePO4).",
+          "hi": "आमतौर पर ऑन-ग्रिड इन्वर्टर पर 5–10 साल, ऑफ-ग्रिड पर 2–5 साल और बैटरी पर 3–5 (लेड-एसिड) या 5–10 साल (LiFePO4) वारंटी होती है।"
+        }
+      ]
+    },
+    "depth3_deepDive": {
+      "technicalExplanation": {
+        "en": "Linear performance warranties guarantee at least ~80–84% of rated output at year 25 (or 30 for N-Type TOPCon), allowing ~0.4%–0.55% annual degradation. Without serial numbers logged on the invoice, claiming warranty years later becomes difficult.",
+        "hi": "परफॉर्मेंस वारंटी 25–30 साल बाद भी कम से कम ~80–84% आउटपुट की गारंटी देती है (~0.4%–0.55% सालाना गिरावट)।"
+      },
+      "vendorTraps": [
+        {
+          "en": "Verbal promises of 'full 25-year guarantee on whole system' — stands, inverters, and batteries never carry 25-year warranties.",
+          "hi": "पूरे सिस्टम पर '25 साल की गारंटी' बोलना — इन्वर्टर और बैटरी की वारंटी कभी 25 साल नहीं होती।"
+        }
+      ]
+    }
+  },
+  {
+    "id": "roof-placement-tilt",
+    "category": "wiring",
+    "thumbWebp": "/assets/webp/wiki-panels-thumb.webp",
+    "backdropWebp": "/assets/webp/wiki-panels-bg.webp",
+    "pillBadge": { "en": "Placement", "hi": "सही जगह" },
+    "title": {
+      "en": "Roof Space, Tilt Angle & Direction",
+      "hi": "छत की जगह, झुकाव और दिशा"
+    },
+    "subtitle": {
+      "en": "How much clear area you need, South tilt, wind safety & airflow",
+      "hi": "कितनी जगह चाहिए, दक्षिण दिशा का कोण, आंधी सुरक्षा और हवा"
+    },
+    "searchTags": ["roof", "chhat", "space", "area", "sq ft", "tilt", "angle", "direction", "south", "dakshin", "elevated", "high rise", "wind", "aandhi"],
+    "depth1_eli5": {
+      "analogy": {
+        "en": "Since India sits north of the equator, the sun spends most of the year slightly in the southern sky. Tilting your panels toward the South helps them catch the sun like a sunflower.",
+        "hi": "भारत भूमध्य रेखा के उत्तर में है, इसलिए सूरज ज़्यादातर समय दक्षिण आकाश में रहता है। पैनल को दक्षिण दिशा की ओर झुकाना उन्हें सूरजमुखी की तरह पूरी धूप देता है।"
+      },
+      "visualRuleOfThumb": {
+        "en": "Budget ~80–100 sq ft of shade-free roof space per 1 kW of solar panels (including walking gap for cleaning).",
+        "hi": "हर 1 kW सोलर पैनल के लिए लगभग 80–100 वर्ग फुट बिना छाया वाली खाली छत मानकर चलें।"
+      }
+    },
+    "depth2_practical": {
+      "buyingAdvice": [
+        {
+          "en": "Optimal tilt angle is roughly equal to your city's latitude (~15°–28° in India).",
+          "hi": "भारत में पैनल का सही झुकाव लगभग 15° से 28° (आपके शहर के अक्षांश के करीब) होता है।"
+        },
+        {
+          "en": "Use an elevated high-rise stand (7–9 ft) if you still want to use the terrace for drying clothes, sitting, or sleeping.",
+          "hi": "अगर छत का इस्तेमाल भी करना चाहते हैं तो 7–9 फीट का ऊंचा (एलिवेटेड) स्टैंड लगवाएं।"
+        }
+      ]
+    },
+    "depth3_deepDive": {
+      "technicalExplanation": {
+        "en": "Elevated structures act like sails in monsoon storms — anchor base plates chemically or into concrete pedestals (civil foundations) and waterproof every roof drill hole with sealant to stop seepage.",
+        "hi": "ऊंचे स्टैंड तेज़ आंधी में हवा पकड़ते हैं — इन्हें मजबूत कंक्रीट फाउंडेशन से जोड़ें और छत के हर ड्रिल छेद में वाटरप्रूफ सीलेंट लगवाएं ताकि बारिश में सीलन न आए।"
+      },
+      "vendorTraps": [
+        {
+          "en": "Drilling into the roof slab without proper waterproofing, causing monsoon leakage.",
+          "hi": "वाटरप्रूफिंग किए बिना छत में ड्रिल करना, जिससे बारिश में पानी टपकने लगता है।"
+        }
+      ],
+      "relatedDiagramPreset": {
+        "panelPlacement": "roof_elevated",
+        "hasRoofShade": false
+      }
+    }
+  },
+  {
+    "id": "maintenance-monsoon-roi",
+    "category": "basics",
+    "thumbWebp": "/assets/webp/wiki-panels-thumb.webp",
+    "backdropWebp": "/assets/webp/wiki-panels-bg.webp",
+    "pillBadge": { "en": "Care & Savings", "hi": "देखभाल और बचत" },
+    "title": {
+      "en": "Maintenance, Monsoon & Payback (ROI)",
+      "hi": "साफ-सफाई, मानसून और पैसा वसूल (ROI)"
+    },
+    "subtitle": {
+      "en": "Cleaning tips, cloudy-day expectations & typical 3–5 year payback",
+      "hi": "धोने का सही तरीका, बारिश में उम्मीद और 3–5 साल में पैसा वापसी"
+    },
+    "searchTags": ["maintenance", "cleaning", "saaf", "wash", "monsoon", "barish", "cloudy", "badal", "roi", "payback", "savings", "bachat", "years"],
+    "depth1_eli5": {
+      "analogy": {
+        "en": "Cleaning dusty solar panels is like wiping spectacles — the clearer the glass, the better it works. Always wash early morning or evening when the glass is cool.",
+        "hi": "धूल भरे पैनल धोना चश्मा साफ करने जैसा है। हमेशा सुबह या शाम को धोएं जब पैनल का कांच ठंडा हो।"
+      },
+      "visualRuleOfThumb": {
+        "en": "With PM Surya Ghar subsidy on a 3 kW home setup, electricity bill savings typically pay back the entire cost in ~3 to 4.5 years — then give nearly free electricity for the next 20+ years.",
+        "hi": "PM सूर्य घर सब्सिडी के साथ 3 kW घरेलू सिस्टम का खर्च आमतौर पर ~3 से 4.5 साल में बिजली बिल बचत से वसूल हो जाता है।"
+      }
+    },
+    "depth2_practical": {
+      "buyingAdvice": [
+        {
+          "en": "NEVER pour cold water on blazing-hot panels at noon — thermal shock can micro-crack the glass.",
+          "hi": "तेज़ दोपहर में गर्म पैनल पर ठंडा पानी कभी न डालें — कांच में दरार आ सकती है।"
+        },
+        {
+          "en": "During heavy monsoon/cloudy days, panels still make ~15%–35% of normal output from diffused light.",
+          "hi": "घने बादलों या बारिश में भी पैनल सामान्य से ~15%–35% बिजली बनाते रहते हैं।"
+        }
+      ]
+    },
+    "depth3_deepDive": {
+      "technicalExplanation": {
+        "en": "Avoid abrasive scrubbers or harsh detergents that damage the anti-reflective coating. Simple soft water + microfiber wiper keeps loss below ~2–3%. Inspect junction boxes and MC4 connectors once a year before monsoon.",
+        "hi": "सख्त ब्रश या डिटर्जेंट से बचें। सादा पानी और मुलायम वाइपर काफी है। साल में एक बार मानसून से पहले MC4 कनेक्टर और तार जांच लें।"
+      },
+      "vendorTraps": [
+        {
+          "en": "Charging hefty mandatory annual maintenance contracts (AMC) for simple residential water washing you can do safely.",
+          "hi": "केवल पैनल धोने के लिए महँगे सालाना AMC चार्ज लेना।"
+        }
+      ]
+    }
+  },
+  {
+    "id": "sizing-basics-surge",
+    "category": "basics",
+    "thumbWebp": "/assets/webp/wiki-batteries-thumb.webp",
+    "backdropWebp": "/assets/webp/wiki-batteries-bg.webp",
+    "pillBadge": { "en": "Appliances", "hi": "उपकरण" },
+    "title": {
+      "en": "Appliance Watts, BLDC Fans & Surge",
+      "hi": "उपकरण के वॉट, BLDC पंखे और सर्ज लोड"
+    },
+    "subtitle": {
+      "en": "Where to find 'W' on any device and cut battery cost with efficient gear",
+      "hi": "किसी भी उपकरण के वॉट कहां देखें और बिजली बचाकर सस्ता सिस्टम पाएं"
+    },
+    "searchTags": ["watts", "sticker", "label", "bldc", "fan", "fridge", "ac", "pump", "microwave", "mixer", "custom", "appliance", "surge"],
+    "depth1_eli5": {
+      "analogy": {
+        "en": "Every electrical device wears a tiny 'nametag' (rating sticker) on its back, bottom, or plug adapter showing its Volts (V), Amps (A), or Watts (W).",
+        "hi": "हर बिजली के उपकरण के पीछे या नीचे एक छोटा स्टीकर होता है जिस पर उसके वॉट (W), वोल्ट (V) या एम्पियर (A) लिखे होते हैं।"
+      },
+      "visualRuleOfThumb": {
+        "en": "If only V and A are printed (like on a laptop charger), multiply them: Watts = Volts × Amps (e.g., 20V × 3.25A = 65W).",
+        "hi": "अगर केवल V और A लिखा हो तो दोनों को गुणा करें: वॉट = वोल्ट × एम्पियर (जैसे 20V × 3.25A = 65W)।"
+      }
+    },
+    "depth2_practical": {
+      "comparisonTable": {
+        "headers": [
+          { "en": "Common Device", "hi": "आम उपकरण" },
+          { "en": "Typical Watts (W)", "hi": "अनुमानित वॉट (W)" }
+        ],
+        "rows": [
+          [
+            { "en": "Old Fan vs. BLDC Fan", "hi": "पुराना पंखा बनाम BLDC पंखा" },
+            { "en": "75W vs. 28–32W (saves >50% battery!)", "hi": "75W बनाम 28–32W (आधी से ज़्यादा बचत!)" }
+          ],
+          [
+            { "en": "Microwave / Electric Kettle", "hi": "माइक्रोवेव / इलेक्ट्रिक केतली" },
+            { "en": "1,000W – 1,500W", "hi": "1,000W – 1,500W" }
+          ],
+          [
+            { "en": "Clothes Iron / Geyser", "hi": "प्रेस (आयरन) / गीज़र" },
+            { "en": "1,000W / 2,000W", "hi": "1,000W / 2,000W" }
+          ],
+          [
+            { "en": "Laptop / RO Water Purifier", "hi": "लैपटॉप / RO प्यूरीफायर" },
+            { "en": "45–65W / 25–40W", "hi": "45–65W / 25–40W" }
+          ]
+        ]
+      },
+      "buyingAdvice": [
+        {
+          "en": "Upgrading 3–4 old 75W ceiling fans to 28W BLDC fans often lets you drop a full battery or panel from your solar budget!",
+          "hi": "3–4 पुराने 75W पंखों को 28W BLDC से बदलने पर अक्सर 1 बैटरी या पैनल का खर्च सीधे बच जाता है!"
+        }
+      ]
+    },
+    "depth3_deepDive": {
+      "technicalExplanation": {
+        "en": "Fridges and inverter ACs do not run at 100% wattage continuously — their compressor cycles on and off based on room/door heat. Resistive heaters (iron, geyser, induction) draw 100% continuously and drain off-grid batteries very fast.",
+        "hi": "फ्रिज और इन्वर्टर AC लगातार पूरे वॉट नहीं खींचते — उनका कंप्रेसर रुक-रुक कर चलता है। वहीं प्रेस/गीज़र लगातार पूरी बिजली खींचकर बैटरी जल्दी खाली कर देते हैं।"
+      },
+      "vendorTraps": [
+        {
+          "en": "Buying a huge battery bank just to run old inefficient fans or water heaters — switching appliances first is far cheaper.",
+          "hi": "पुराने ज़्यादा बिजली खाने वाले पंखों के लिए बड़ी बैटरी खरीदना — पहले BLDC पंखा लेना ज़्यादा सस्ता पड़ता है।"
+        }
+      ]
+    }
+  },
+  {
+    "id": "vendor-red-flags",
+    "category": "scams",
+    "thumbWebp": "/assets/webp/wiki-scams-thumb.webp",
+    "backdropWebp": "/assets/webp/wiki-scams-bg.webp",
+    "pillBadge": { "en": "Protect Money", "hi": "पैसा बचाएं" },
+    "title": { "en": "Vendor Red Flags & Quote Checklist", "hi": "वेंडर के झांसे और कोटेशन चेकलिस्ट" },
+    "subtitle": {
+      "en": "Oversizing, missing datasheets, thin wires & fake subsidy promises",
+      "hi": "ओवर-साइजिंग, अधूरे बिल, पतले तार और झूठे सब्सिडी वादे"
+    },
+    "searchTags": ["scam", "fraud", "dhoka", "vendor", "dealer", "quote", "bill", "quotation", "warranty", "subsidy", "surya ghar", "oversize", "price", "rate", "checklist"],
+    "depth1_eli5": {
+      "analogy": {
+        "en": "If a salesperson offers you a giant truck when you only need a scooter to carry groceries, they are earning commission on the extra steel — not helping you.",
+        "hi": "अगर कोई सेल्समैन सब्ज़ी लाने के लिए स्कूटर की जगह बड़ा ट्रक बेच दे, तो फायदा सिर्फ उसका है — आपका नहीं।"
+      },
+      "visualRuleOfThumb": {
+        "en": "Never pay an advance on a lump-sum WhatsApp quote that only says '5kW Solar Complete Set — ₹3,40,000' with zero brand or wire details.",
+        "hi": "सिर्फ '5kW सोलर पूरा सेट — ₹3,40,000' लिखे अधूरे कोटेशन पर कभी एडवांस न दें।"
+      }
+    },
+    "depth2_practical": {
+      "buyingAdvice": [
+        {
+          "en": "Always compare at least 2–3 written itemized quotes side by side using the Quote Check tab.",
+          "hi": "कम से कम 2–3 डीलरों के अलग-अलग सामान लिखे हुए बिल को 'कोटेशन जांच' टैब में मिलाकर देखें।"
+        },
+        {
+          "en": "Verify PM Surya Ghar subsidy eligibility only on pmsuryaghar.gov.in — never hand cash to middlemen.",
+          "hi": "पीएम सूर्य घर सब्सिडी की पात्रता केवल pmsuryaghar.gov.in पर जांचें — बिचौलियों को नकद न दें।"
+        }
+      ]
+    },
+    "depth3_deepDive": {
+      "technicalExplanation": {
+        "en": "A trustworthy quotation clearly separates DC panel capacity (kWp), inverter AC rating (kVA/kW), battery Ah & chemistry, cable cross-section (sq mm), mounting structure material/weight, net-meter fees, and separate product vs. performance warranty terms.",
+        "hi": "एक भरोसेमंद कोटेशन में पैनल क्षमता (kWp), इन्वर्टर रेटिंग (kVA/kW), बैटरी प्रकार व Ah, तार की मोटाई (sq mm), स्टैंड का मटेरियल/वजन, नेट मीटर फीस और वारंटी की शर्तें साफ-साफ अलग लिखी होती हैं।"
+      },
+      "vendorTraps": [
+        {
+          "en": "Claiming '25-year full replacement warranty' without explaining Product (10–12 yrs) vs. Linear Output warranty (25 yrs).",
+          "hi": "प्रोडक्ट वारंटी (10–12 साल) और परफॉर्मेंस वारंटी (25 साल) का फर्क बताए बिना '25 साल की पूरी गारंटी' बोलना।"
+        },
+        {
+          "en": "Inflating system size by 30%–50% above actual load just to bump the invoice total.",
+          "hi": "बिल बढ़ाने के लिए असली ज़रूरत से 30%–50% बड़ा सिस्टम चिपकाना।"
+        }
+      ],
+      "relatedDiagramPreset": {
+        "topology": "hybrid",
+        "panelCount": 8,
+        "panelPlacement": "roof_low"
+      }
+    }
+  }
+]
