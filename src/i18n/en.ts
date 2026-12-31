@@ -77,7 +77,7 @@ export const en = {
     upiLabel: 'UPI ID',
     noteLabel: 'Note',
     noteValue: 'Tip for Solar Hisaab',
-    openUpi: 'Open UPI App',
+    paymentHint: 'In India? Scan with any UPI app, or copy the UPI ID and paste it in Paytm / PhonePe / GPay / BHIM. Outside India or paying by card/PayPal? Use Buy Me a Coffee.',
     buyCoffee: 'Buy Me a Coffee',
     closing: 'Thank you sincerely for your kindness and support.',
     copiedToast: 'UPI ID copied',

@@ -79,7 +79,7 @@ export const hi: TranslationDict = {
     upiLabel: 'UPI ID',
     noteLabel: 'नोट',
     noteValue: 'Tip for Solar Hisaab',
-    openUpi: 'UPI ऐप खोलें',
+    paymentHint: 'भारत से हैं? किसी भी UPI ऐप से QR स्कैन करें, या UPI ID कॉपी करके Paytm / PhonePe / GPay / BHIM में पेस्ट करें। विदेश से या कार्ड/PayPal से भुगतान करने के लिए Buy Me a Coffee उपयोग करें।',
     buyCoffee: 'Buy Me a Coffee',
     closing: 'आपकी उदारता और सहयोग के लिए हार्दिक धन्यवाद।',
     copiedToast: 'UPI ID कॉपी हो गई',

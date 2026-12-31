@@ -1,12 +1,11 @@
 import { useState } from 'react';
-import { Check, Coffee, Copy, Smartphone, X } from 'lucide-react';
+import { Check, Coffee, Copy, X } from 'lucide-react';
 import { useAppStore } from '../../store/useAppStore';
 
 const PAYEE_NAME = 'Bishal Poonia';
 const UPI_ID = '7742059898@ptsbi';
 const PAYMENT_NOTE = 'Tip for Solar Hisaab';
 const BUY_COFFEE_URL = 'https://buymeacoffee.com/beeshoepew';
-const UPI_DEEP_LINK = `upi://pay?pa=7742059898%40ptsbi&pn=Bishal%20Poonia&tn=${encodeURIComponent(PAYMENT_NOTE)}&cu=INR`;
 
 interface TipModalProps {
   open: boolean;
@@ -160,21 +159,21 @@ export function TipModal({ open, onClose }: TipModalProps) {
           </div>
         </div>
 
-        {/* Action buttons: 2-column grid > 420px */}
-        <div className="mt-3 grid grid-cols-1 gap-2 min-[421px]:grid-cols-2">
-          <a
-            href={UPI_DEEP_LINK}
-            className="flex min-h-[42px] items-center justify-center gap-1.5 rounded-xl px-3 text-[12px] font-bold"
-            style={{ backgroundColor: 'var(--accent-emerald)', color: '#FFFFFF' }}
-          >
-            <Smartphone className="h-4 w-4 shrink-0" />
-            <span>{t.support.openUpi}</span>
-          </a>
+        {/* Payment hint */}
+        <p
+          className="mt-2.5 text-center text-[11px] leading-snug"
+          style={{ color: 'var(--text-muted)' }}
+        >
+          {t.support.paymentHint}
+        </p>
+
+        {/* Buy Me a Coffee button */}
+        <div className="mt-2.5">
           <a
             href={BUY_COFFEE_URL}
             target="_blank"
             rel="noopener noreferrer"
-            className="flex min-h-[42px] items-center justify-center gap-1.5 rounded-xl border px-3 text-[12px] font-bold"
+            className="flex min-h-[42px] w-full items-center justify-center gap-1.5 rounded-xl border px-3 text-[12px] font-bold"
             style={{
               backgroundColor: 'var(--pill-amber-bg)',
               borderColor: 'var(--accent-amber)',
