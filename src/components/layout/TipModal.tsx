@@ -4,7 +4,6 @@ import { useAppStore } from '../../store/useAppStore';
 
 const PAYEE_NAME = 'Bishal Poonia';
 const UPI_ID = '7742059898@ptsbi';
-const PAYMENT_NOTE = 'Tip for Solar Hisaab';
 const BUY_COFFEE_URL = 'https://buymeacoffee.com/beeshoepew';
 
 interface TipModalProps {
