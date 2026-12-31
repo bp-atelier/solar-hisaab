@@ -3,10 +3,10 @@ import { Check, Coffee, Copy, Smartphone, X } from 'lucide-react';
 import { useAppStore } from '../../store/useAppStore';
 
 const PAYEE_NAME = 'Bishal Poonia';
-const UPI_ID = '7742059898@PTYES';
+const UPI_ID = '7742059898@ptsbi';
 const PAYMENT_NOTE = 'Tip for Solar Hisaab';
 const BUY_COFFEE_URL = 'https://buymeacoffee.com/beeshoepew';
-const UPI_DEEP_LINK = `upi://pay?pa=7742059898%40PTYES&pn=Bishal%20Poonia&tn=${encodeURIComponent(PAYMENT_NOTE)}&cu=INR`;
+const UPI_DEEP_LINK = `upi://pay?pa=7742059898%40ptsbi&pn=Bishal%20Poonia&tn=${encodeURIComponent(PAYMENT_NOTE)}&cu=INR`;
 
 interface TipModalProps {
   open: boolean;
