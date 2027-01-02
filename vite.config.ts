@@ -11,7 +11,6 @@ export default defineConfig({
     VitePWA({
       registerType: 'autoUpdate',
       manifest: false,
-      includeAssets: ['favicon.svg', 'manifest.webmanifest', 'upi-qr.png'],
       workbox: {
         globPatterns: ['**/*.{js,css,html,ico,png,svg,webp,json,webmanifest}'],
         cleanupOutdatedCaches: true,
